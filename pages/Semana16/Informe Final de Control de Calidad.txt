@@ -1,0 +1,67 @@
+﻿AXORA ACADEMY    /    CONTROL DE ENTREGA ACADÉMICA
+Taller de Desarrollo de Aplicaciones · 13 de diciembre de 2026
+Versión comunicada por el responsable del proyecto
+0.1.0-izipay-sim-unified-2026-12-12
+
+01   Qué se comprobó
+Se revisaron las copias en PUBLICACION_FINAL_PORTAFOLIO. El límite de
+50 000 000 bytes se aplica a cada archivo que se sube. El índice 10B detalla
+nombre, finalidad, tamaño, ubicación y resultado de cada comprobación.
+Los seis ZIP son independientes. Ningún archivo requiere unir fragmentos.
+
+Se abrió cada contenedor y se cotejaron su CRC y sus entradas con el inventario
+interno de bytes y SHA-256. El inventario de cada ZIP excluye su propia fila.
+También se revisó el libro XLSX del material de aula. Los scripts y las fuentes
+se compararon con las copias saneadas en memoria. La revisión fue estática.
+
+02   Protección de los materiales
+Los ocho manuales V3 conservan 179 páginas. Se retiraron del flujo de texto
+de las copias el código de alumno y su rótulo. Se conserva la autoría académica.
+Se revisaron las ocho carátulas y se comprobó la igualdad del contenido de
+las otras 171 páginas con los PDF V3. Las imágenes proceden del trabajo de
+saneamiento de V3. Las referencias al paquete de estudio anterior en los
+manuales tienen carácter histórico. Para este conjunto use 10B y 10C.
+
+Se omitieron los entornos locales privados, las claves de acceso, los QR de
+cobro y contacto, los registros operativos y los resultados con identificadores
+personales. Se retiraron de las copias los datos del receptor, identificadores
+de aplicación y referencias de cuentas reales. Los tests conservan valores
+de ensayo. Los archivos de ejemplo requieren configuración independiente.
+No use estas copias para recibir pagos, identificar personas ni operar servicios.
+
+03   Ejecutable reservado
+Se leyó el JAR original, incluidas 78 bibliotecas anidadas. El número de
+recepción y las imágenes de pago integradas impiden distribuir una copia
+exacta bajo la regla de privacidad. Se verificó en memoria el ciclo de
+compresión, división, unión y extracción. No se distribuyen el JAR ni sus
+partes. La ficha de 04 incluye la huella y los tamaños obtenidos.
+El nombre de versión comunicado y la versión Maven interna son datos distintos.
+
+04   Base de datos
+Se identificaron 89 archivos SQL en el árbol de distribución de origen.
+De ellos, 58 están en database, 26 son recursos de aula del backend y cinco
+pertenecen a la documentación de datos. Se comparó cada cuerpo de los pasos
+00, 01, 02 y 03 con el consolidado. Los informes del modelo se preservan
+por fecha. Los índices DDL describen definiciones textuales, sin certificar
+el estado de una base operativa. No se localizó un único volcado final
+distribuible ni un proyecto nativo DrawSQL. La restauración integral de
+producción no está acreditada. La guía 05E delimita la instalación inicial.
+
+05   Preservación
+El control previo y posterior de 723 archivos coincidió. Incluye los archivos
+del proyecto local fuera de directorios de compilación, dependencias, control
+de versiones y cachés, los ocho manuales V3, el QR y materiales de apoyo
+de 08.03, 08.04, 08.05 y 08.08. Se omitieron enlaces de archivos en el
+recorrido del proyecto. La huella agregada se calcula sobre la concatenación
+en orden de ruta de cada ruta absoluta de Windows y su SHA-256 en minúsculas,
+en UTF-8, sin separadores. El valor anterior y posterior es el siguiente.
+
+318d31155782c924ffc1936231bb02a35905dbd97ecc984ccc222fbdb6eb63ac
+
+06   Alcance
+El QR contiene https://axoraacademy.northcentralus.cloudapp.azure.com/
+Se decodificó la imagen local y se cotejaron sus píxeles con la imagen insertada.
+Se comprobaron los enlaces del PDF sin abrir el sitio. No se contrastó el servidor
+con la copia local. No se iniciaron servicios ni se compilaron proyectos.
+No se ejecutó SQL ni Docker. La práctica de contenedores queda pendiente.
+No se publicó ningún archivo en Internet. Costo adicional de esta operación, S/ 0.00.

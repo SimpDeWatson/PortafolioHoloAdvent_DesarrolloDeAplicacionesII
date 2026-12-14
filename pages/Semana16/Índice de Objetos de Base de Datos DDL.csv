@@ -1,0 +1,138 @@
+﻿Origen;Línea;Operación;Objeto;Nombre;Tabla de índice o de alteración
+01_DESARROLLO/backend/src/main/resources/academico/mysql-preparacion.sql;3;CREATE;DATABASE;axora_taller_sql;
+01_DESARROLLO/backend/src/main/resources/academico/mysql-preparacion.sql;5;CREATE;TABLE;alumnos;
+01_DESARROLLO/backend/src/main/resources/academico/mysql-preparacion.sql;10;CREATE;TABLE;cursos;
+01_DESARROLLO/backend/src/main/resources/academico/mysql-preparacion.sql;17;CREATE;TABLE;matriculas;
+01_DESARROLLO/backend/src/main/resources/academico/mysql-u1-l5.sql;2;CREATE;TABLE;aulas_l1;
+01_DESARROLLO/backend/src/main/resources/academico/mysql-u3-l5.sql;2;CREATE;VIEW;v_matriculas_l3;
+01_DESARROLLO/backend/src/main/resources/academico/mysql-u4-l2.sql;3;CREATE;PROCEDURE;informe_curso_l4;
+01_DESARROLLO/database/00_create_database.sql;2;CREATE;DATABASE;axora_academy;
+01_DESARROLLO/database/01_schema.sql;7;CREATE;TABLE;usuarios;
+01_DESARROLLO/database/01_schema.sql;23;CREATE;TABLE;perfiles;
+01_DESARROLLO/database/01_schema.sql;43;CREATE;TABLE;roles;
+01_DESARROLLO/database/01_schema.sql;48;CREATE;TABLE;permisos;
+01_DESARROLLO/database/01_schema.sql;53;CREATE;TABLE;rol_permisos;
+01_DESARROLLO/database/01_schema.sql;61;CREATE;TABLE;usuario_roles;
+01_DESARROLLO/database/01_schema.sql;79;CREATE;TABLE;categorias;
+01_DESARROLLO/database/01_schema.sql;91;CREATE;TABLE;cursos;
+01_DESARROLLO/database/01_schema.sql;121;CREATE;TABLE;curso_instructores;
+01_DESARROLLO/database/01_schema.sql;132;CREATE;TABLE;modulos;
+01_DESARROLLO/database/01_schema.sql;147;CREATE;TABLE;lecciones;
+01_DESARROLLO/database/01_schema.sql;167;CREATE;TABLE;recursos;
+01_DESARROLLO/database/01_schema.sql;182;CREATE;TABLE;matriculas;
+01_DESARROLLO/database/01_schema.sql;196;CREATE;TABLE;progreso_lecciones;
+01_DESARROLLO/database/01_schema.sql;209;CREATE;TABLE;favoritos;
+01_DESARROLLO/database/01_schema.sql;219;CREATE;TABLE;evaluaciones;
+01_DESARROLLO/database/01_schema.sql;242;CREATE;TABLE;preguntas;
+01_DESARROLLO/database/01_schema.sql;256;CREATE;TABLE;opciones;
+01_DESARROLLO/database/01_schema.sql;271;CREATE;TABLE;intentos;
+01_DESARROLLO/database/01_schema.sql;299;CREATE;TABLE;respuestas;
+01_DESARROLLO/database/01_schema.sql;318;CREATE;TABLE;certificados;
+01_DESARROLLO/database/01_schema.sql;335;CREATE;TABLE;insignias;
+01_DESARROLLO/database/01_schema.sql;345;CREATE;TABLE;usuario_insignias;
+01_DESARROLLO/database/01_schema.sql;355;CREATE;TABLE;rutas;
+01_DESARROLLO/database/01_schema.sql;369;CREATE;TABLE;ruta_cursos;
+01_DESARROLLO/database/01_schema.sql;380;CREATE;TABLE;actividades;
+01_DESARROLLO/database/01_schema.sql;402;CREATE;TABLE;resultados_actividades;
+01_DESARROLLO/database/01_schema.sql;418;CREATE;TABLE;retos;
+01_DESARROLLO/database/01_schema.sql;433;CREATE;TABLE;reto_actividades;
+01_DESARROLLO/database/01_schema.sql;444;CREATE;TABLE;participaciones_retos;
+01_DESARROLLO/database/01_schema.sql;454;CREATE;TABLE;proyectos;
+01_DESARROLLO/database/01_schema.sql;468;CREATE;TABLE;entregas_proyectos;
+01_DESARROLLO/database/01_schema.sql;490;CREATE;TABLE;anuncios;
+01_DESARROLLO/database/01_schema.sql;504;CREATE;TABLE;notificaciones;
+01_DESARROLLO/database/01_schema.sql;520;CREATE;TABLE;auditoria;
+01_DESARROLLO/database/01_schema.sql;533;CREATE;VIEW;v_matriculas_validas;
+01_DESARROLLO/database/01_schema.sql;542;CREATE;VIEW;v_progreso_cursos;
+01_DESARROLLO/database/01_schema.sql;553;CREATE;VIEW;v_evaluaciones_vigentes;
+01_DESARROLLO/database/01_schema.sql;563;CREATE;VIEW;v_elegibilidad_certificados;
+01_DESARROLLO/database/01_schema.sql;582;CREATE;VIEW;v_avance_retos;
+01_DESARROLLO/database/01_schema.sql;597;CREATE;PROCEDURE;registrar_estudiante;
+01_DESARROLLO/database/01_schema.sql;634;CREATE;PROCEDURE;gestionar_rol;
+01_DESARROLLO/database/01_schema.sql;677;CREATE;PROCEDURE;iniciar_intento;
+01_DESARROLLO/database/01_schema.sql;718;CREATE;PROCEDURE;registrar_progreso;
+01_DESARROLLO/database/01_schema.sql;747;CREATE;PROCEDURE;emitir_certificado;
+01_DESARROLLO/database/01_schema.sql;783;CREATE;PROCEDURE;revocar_certificado;
+01_DESARROLLO/database/02_indexes.sql;9;CREATE (DDL dinámico);INDEX;ix_curso_catalogo;cursos
+01_DESARROLLO/database/02_indexes.sql;17;CREATE (DDL dinámico);INDEX;ix_curso_destacados;cursos
+01_DESARROLLO/database/02_indexes.sql;25;CREATE (DDL dinámico);INDEX;ix_matricula_curso_estado;matriculas
+01_DESARROLLO/database/02_indexes.sql;33;CREATE (DDL dinámico);INDEX;ix_matricula_fecha;matriculas
+01_DESARROLLO/database/02_indexes.sql;41;CREATE (DDL dinámico);INDEX;ix_intento_aprobacion;intentos
+01_DESARROLLO/database/02_indexes.sql;49;CREATE (DDL dinámico);INDEX;ix_resultado_avance;resultados_actividades
+01_DESARROLLO/database/02_indexes.sql;57;CREATE (DDL dinámico);INDEX;ix_notificacion_bandeja;notificaciones
+01_DESARROLLO/database/02_indexes.sql;65;CREATE (DDL dinámico);INDEX;ix_auditoria_fecha;auditoria
+01_DESARROLLO/database/02_indexes.sql;73;CREATE (DDL dinámico);INDEX;ix_auditoria_objeto;auditoria
+01_DESARROLLO/database/datos_academicos/01_presentacion_universitaria.sql;8;CREATE;TEMPORARY TABLE;axora_presentacion_control;
+01_DESARROLLO/database/datos_academicos/02_cohorte_universitaria.sql;10;CREATE;TEMPORARY TABLE;control_cohorte;
+01_DESARROLLO/database/datos_academicos/02_cohorte_universitaria.sql;13;CREATE;TEMPORARY TABLE;miembros_cohorte;
+01_DESARROLLO/database/datos_academicos/02_cohorte_universitaria.sql;50;CREATE;TEMPORARY TABLE;itinerario;
+01_DESARROLLO/database/datos_academicos/02_cohorte_universitaria.sql;105;CREATE;TEMPORARY TABLE;identidades_cohorte;
+01_DESARROLLO/database/datos_academicos/02_cohorte_universitaria.sql;121;CREATE;TEMPORARY TABLE;grupos_cohorte;
+01_DESARROLLO/database/datos_academicos/02_cohorte_universitaria.sql;132;CREATE;TEMPORARY TABLE;matriculas_cohorte;
+01_DESARROLLO/database/datos_academicos/02_cohorte_universitaria.sql;144;CREATE;TEMPORARY TABLE;lecciones_cohorte;
+01_DESARROLLO/database/datos_academicos/02_cohorte_universitaria.sql;165;CREATE;TEMPORARY TABLE;practicas_cohorte;
+01_DESARROLLO/database/datos_academicos/02_cohorte_universitaria.sql;169;CREATE;TEMPORARY TABLE;respuestas_laboratorio;
+01_DESARROLLO/database/datos_academicos/02_cohorte_universitaria.sql;187;CREATE;TEMPORARY TABLE;evaluaciones_cohorte;
+01_DESARROLLO/database/datos_academicos/02_cohorte_universitaria.sql;197;CREATE;TEMPORARY TABLE;preguntas_cohorte;
+01_DESARROLLO/database/datos_academicos/02_cohorte_universitaria.sql;229;CREATE;TEMPORARY TABLE;proyectos_cohorte;
+01_DESARROLLO/database/datos_academicos/02_cohorte_universitaria.sql;248;CREATE;TEMPORARY TABLE;logros_cohorte;
+01_DESARROLLO/database/datos_academicos/02_cohorte_universitaria.sql;323;CREATE;TEMPORARY TABLE;avisos_cohorte;
+01_DESARROLLO/database/datos_academicos/02_cohorte_universitaria.sql;376;CREATE;TEMPORARY TABLE;orden_avisos_cohorte;
+01_DESARROLLO/database/datos_academicos/02_cohorte_universitaria.sql;380;CREATE;TEMPORARY TABLE;ids_avisos_cohorte;
+01_DESARROLLO/database/datos_academicos/02_cohorte_universitaria.sql;384;CREATE;TEMPORARY TABLE;referencias_avisos_cohorte;
+01_DESARROLLO/database/datos_academicos/02_cohorte_universitaria.sql;394;CREATE;TEMPORARY TABLE;cartelera_cohorte;
+01_DESARROLLO/database/datos_academicos/02_retirar_cohorte.sql;6;CREATE;TEMPORARY TABLE;control_retiro;
+01_DESARROLLO/database/datos_academicos/02_retirar_cohorte.sql;9;CREATE;TEMPORARY TABLE;usuarios_cohorte;
+01_DESARROLLO/database/datos_academicos/02_retirar_cohorte.sql;12;CREATE;TEMPORARY TABLE;matriculas_retiro;
+01_DESARROLLO/database/datos_academicos/02_retirar_cohorte.sql;14;CREATE;TEMPORARY TABLE;anuncios_retiro;
+01_DESARROLLO/database/datos_academicos/02_retirar_cohorte.sql;17;CREATE;TEMPORARY TABLE;avisos_retiro;
+01_DESARROLLO/database/migrations/10_gestion_roles_academicos.sql;7;CREATE;PROCEDURE;gestionar_rol;
+01_DESARROLLO/database/migrations/13_gestion_usuarios_y_asignaciones.sql;16;CREATE;TABLE;matricula_tutores;
+01_DESARROLLO/database/migrations/13_gestion_usuarios_y_asignaciones.sql;33;CREATE;PROCEDURE;gestionar_rol;
+01_DESARROLLO/database/migrations/13_gestion_usuarios_y_asignaciones.sql;123;CREATE;PROCEDURE;gestionar_asignacion_academica;
+01_DESARROLLO/database/migrations/13_gestion_usuarios_y_asignaciones.sql;204;CREATE;PROCEDURE;derivar_consulta_tutoria;
+01_DESARROLLO/database/migrations/15_frecuentes_y_valoraciones.sql;6;CREATE;TABLE;curso_preguntas_frecuentes;
+01_DESARROLLO/database/migrations/15_frecuentes_y_valoraciones.sql;16;CREATE;TABLE;valoraciones_cursos;
+01_DESARROLLO/database/migrations/15_frecuentes_y_valoraciones.sql;27;CREATE;PROCEDURE;registrar_valoracion_curso;
+01_DESARROLLO/database/migrations/16_completar_catalogo_academico.sql;6;CREATE;TEMPORARY TABLE;axora_edicion_catalogo;
+01_DESARROLLO/database/migrations/19_progreso_apertura_leccion.sql;5;CREATE;PROCEDURE;registrar_progreso;
+01_DESARROLLO/database/migrations/24_material_academico_oficial.sql;2969;CREATE;TABLE;aulas_l1;
+01_DESARROLLO/database/migrations/24_material_academico_oficial.sql;3051;CREATE;TABLE;p1_alumnos;
+01_DESARROLLO/database/migrations/24_material_academico_oficial.sql;3052;CREATE;TABLE;p1_cursos;
+01_DESARROLLO/database/migrations/24_material_academico_oficial.sql;3053;CREATE;TABLE;p1_matriculas;
+01_DESARROLLO/database/migrations/24_material_academico_oficial.sql;3681;CREATE;VIEW;v_matriculas_l3;
+01_DESARROLLO/database/migrations/24_material_academico_oficial.sql;3763;CREATE;TABLE;p3_ediciones;
+01_DESARROLLO/database/migrations/24_material_academico_oficial.sql;3767;CREATE;TABLE;p3_inscripciones;
+01_DESARROLLO/database/migrations/24_material_academico_oficial.sql;3774;CREATE;VIEW;v_p3_inscritos;
+01_DESARROLLO/database/migrations/24_material_academico_oficial.sql;3872;CREATE;PROCEDURE;informe_curso_l4;
+01_DESARROLLO/database/migrations/25_perfil_estudiante.sql;3;ALTER;TABLE;axora_academy.perfiles;axora_academy.perfiles
+01_DESARROLLO/database/migrations/27_sesiones_tutoria.sql;2;CREATE;TABLE;axora_academy.tutoria_sesiones;
+01_DESARROLLO/database/migrations/29_continuidad_academica.sql;10;CREATE;VIEW;v_matriculas_validas;
+01_DESARROLLO/database/migrations/29_continuidad_academica.sql;22;CREATE;VIEW;v_elegibilidad_certificados;
+01_DESARROLLO/database/migrations/29_reversion_continuidad_academica.sql;4;CREATE;VIEW;v_matriculas_validas;
+01_DESARROLLO/database/migrations/29_reversion_continuidad_academica.sql;13;CREATE;VIEW;v_elegibilidad_certificados;
+01_DESARROLLO/database/migrations/30_comercio_academico.sql;13;CREATE;TABLE;compras_cursos;
+01_DESARROLLO/database/migrations/33_rol_unico.sql;10;CREATE;PROCEDURE;retirar_asignaciones_incompatibles;
+01_DESARROLLO/database/migrations/33_rol_unico.sql;33;CREATE;PROCEDURE;preparar_rol_unico_33;
+01_DESARROLLO/database/migrations/33_rol_unico.sql;68;ALTER;TABLE;usuario_roles;usuario_roles
+01_DESARROLLO/database/migrations/33_rol_unico.sql;69;ALTER;TABLE;usuario_roles;usuario_roles
+01_DESARROLLO/database/migrations/33_rol_unico.sql;76;CREATE;TEMPORARY TABLE;axora_roles_33;
+01_DESARROLLO/database/migrations/33_rol_unico.sql;119;ALTER;TABLE;usuario_roles;usuario_roles
+01_DESARROLLO/database/migrations/33_rol_unico.sql;140;CREATE;TRIGGER;axora_principal_usuario_bu;
+01_DESARROLLO/database/migrations/33_rol_unico.sql;150;CREATE;TRIGGER;axora_principal_rol_bu;
+01_DESARROLLO/database/migrations/33_rol_unico.sql;157;CREATE;TRIGGER;axora_principal_rol_bd;
+01_DESARROLLO/database/migrations/33_rol_unico.sql;164;CREATE;TRIGGER;axora_principal_rol_bi;
+01_DESARROLLO/database/migrations/33_rol_unico.sql;171;CREATE;TRIGGER;axora_principal_perfil_bu;
+01_DESARROLLO/database/migrations/33_rol_unico.sql;180;CREATE;TRIGGER;axora_permisos_admin_bu;
+01_DESARROLLO/database/migrations/33_rol_unico.sql;188;CREATE;TRIGGER;axora_permisos_admin_bd;
+01_DESARROLLO/database/migrations/33_rol_unico.sql;195;CREATE;PROCEDURE;gestionar_cuenta;
+01_DESARROLLO/database/migrations/33_rol_unico.sql;256;CREATE;PROCEDURE;gestionar_rol;
+01_DESARROLLO/database/migrations/34_catalogo_multidisciplinario.sql;2117;CREATE;TABLE;lineas;
+01_DESARROLLO/database/migrations/34_catalogo_multidisciplinario.sql;2147;CREATE;TABLE;lineas;
+01_DESARROLLO/database/migrations/37_perfil_unificado.sql;3;ALTER;TABLE;axora_academy.perfiles;axora_academy.perfiles
+01_DESARROLLO/database/migrations/38_gestion_perfiles_internos.sql;8;CREATE;PROCEDURE;gestionar_perfil_interno;
+01_DESARROLLO/database/migrations/38_gestion_perfiles_internos.sql;102;CREATE;PROCEDURE;gestionar_asignacion_interna;
+01_DESARROLLO/database/migrations/38_gestion_perfiles_internos.sql;185;CREATE;TEMPORARY TABLE;correos_internos_38;
+01_DESARROLLO/database/migrations/38_gestion_perfiles_internos.sql;188;CREATE;TEMPORARY TABLE;verificacion_internos_38;
+01_DESARROLLO/database/migrations/39_reconocimientos_academicos.sql;24;CREATE;PROCEDURE;otorgar_insignias_academicas;
+04_DOCUMENTACION/BASE_DATOS_AXORA/2026-11-22-presentacion-universitaria/04_reversion_posterior.sql;6;CREATE;TEMPORARY TABLE;axora_presentacion_reversion;
